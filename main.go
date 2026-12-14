@@ -1,14 +1,16 @@
 package main 
 import"fmt"
-func sumNums(arr[]int)int{
-	sum:= 0
-	for _, v:=range arr{
-		sum += v
+func findMax(nums[]int)int{
+	maxVal:=nums[0]
+ for _, v :=range nums{
+	if v > maxVal{
+		maxVal = v
 	}
-	return sum
+ }
+ return maxVal
 }
 func main(){
-	data :=[]int{10,20,30,40,50}
-	total := sumNums(data)
-	fmt.Println("总和 =",total)
+	data := []int{10,50,20,8,33}
+	result := findMax(data)
+	fmt.Println("最大值是；",result)
 }
