@@ -1,11 +1,17 @@
 package main 
 import"fmt"
 func main(){
-	socre := make(map[string]int)
-	socre["zhangsan"] = 88
-	socre["lisi"] = 95
-	fmt.Println("lisi的分数",socre["lisi"])
-	for k,v :=range socre {
-		fmt.Println("敏智：",k,"分数；",v)
+	score := make(map[string]int)
+	score["zhangsan"] = 88
+	score["lisi"] = 95
+	val,ok:= score["wangwu"]
+	if ok {
+		fmt.Println("找到了,分数;",val)
+	}else{
+		fmt.Println("没有找到wangwu")
 	}
+	delete(score,"zhangsan")
+	fmt.Println(score)
 }
+	
+	
