@@ -1,7 +1,10 @@
 package main
 import"fmt"
 func main(){
-	name:="坤"
-	age:=21
-fmt.Println("新民：",name)
-fmt.Println("年纪；",age)}
+var name string
+name = "周宇坤"
+age := 21
+isLearning :=true
+fmt.Println("姓名：",name)
+fmt.Println("年龄：",age)
+fmt.Println("正在学习Go:",isLearning)}
