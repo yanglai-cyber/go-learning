@@ -1,12 +1,14 @@
 package main 
 import"fmt"
-func main(){
-	nums :=[]int{10,20,30}
-	nums = append(nums, 40,50)
-	sum :=0
-	for _, value := range nums {
-		fmt.Println(value)
-		sum += value 
+func sumNums(arr[]int)int{
+	sum:= 0
+	for _, v:=range arr{
+		sum += v
 	}
-	fmt.Println("总和:",sum)
-} 
+	return sum
+}
+func main(){
+	data :=[]int{10,20,30,40,50}
+	total := sumNums(data)
+	fmt.Println("总和 =",total)
+}
