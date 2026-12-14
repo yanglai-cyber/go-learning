@@ -1,11 +1,12 @@
 package main 
 import"fmt"
 func main(){
-	for i := 1;i <= 10;i++{
-		if i%2 == 0{
-			fmt.Println(i,"是偶数")
-		}else{
-			fmt.Println(i,"是奇数")
-		}
+	nums :=[]int{10,20,30}
+	nums = append(nums, 40,50)
+	sum :=0
+	for _, value := range nums {
+		fmt.Println(value)
+		sum += value 
 	}
+	fmt.Println("总和:",sum)
 } 
