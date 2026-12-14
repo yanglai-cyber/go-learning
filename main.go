@@ -1,17 +1,12 @@
 package main 
 import"fmt"
 func main(){
-	score := make(map[string]int)
-	score["zhangsan"] = 88
-	score["lisi"] = 95
-	val,ok:= score["wangwu"]
-	if ok {
-		fmt.Println("找到了,分数;",val)
-	}else{
-		fmt.Println("没有找到wangwu")
+	wordCount := make(map[string]int)
+	words :=[]string{"go","is","fun","go","is","simple"}
+	for _, w := range words {
+		wordCount[w]++
 	}
-	delete(score,"zhangsan")
-	fmt.Println(score)
+	fmt.Println(wordCount)
 }
 	
 	
