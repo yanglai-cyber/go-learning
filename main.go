@@ -4,17 +4,14 @@ type Person struct{
 	name string
 	age int
 }
-func main(){
-	var p1 Person
-	p1.name = "tom"
-	p1.age = 20
-	p2 := Person{
-		name:"jack",
-		age : 22,
-	}
-	fmt.Println(p1)
-    fmt.Println(p2)
-	fmt.Println(p1.name,p1.age)
+func(p Person)SayHello(){
+	fmt.Println("你好，我是",p.name,",今年",p.age,"岁")
 }
-	
+func main(){
+	p :=Person{
+		name:"tom",
+		age:20,
+	}
+	p.SayHello()
+}	
 	
