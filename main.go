@@ -1,10 +1,11 @@
-package main
+package main 
 import"fmt"
 func main(){
-var name string
-name = "周宇坤"
-age := 21
-isLearning :=true
-fmt.Println("姓名：",name)
-fmt.Println("年龄：",age)
-fmt.Println("正在学习Go:",isLearning)}
+	for i := 1;i <= 10;i++{
+		if i%2 == 0{
+			fmt.Println(i,"是偶数")
+		}else{
+			fmt.Println(i,"是奇数")
+		}
+	}
+} 
