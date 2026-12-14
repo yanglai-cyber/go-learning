@@ -1,12 +1,20 @@
 package main 
 import"fmt"
+type Person struct{
+	name string
+	age int
+}
 func main(){
-	wordCount := make(map[string]int)
-	words :=[]string{"go","is","fun","go","is","simple"}
-	for _, w := range words {
-		wordCount[w]++
+	var p1 Person
+	p1.name = "tom"
+	p1.age = 20
+	p2 := Person{
+		name:"jack",
+		age : 22,
 	}
-	fmt.Println(wordCount)
+	fmt.Println(p1)
+    fmt.Println(p2)
+	fmt.Println(p1.name,p1.age)
 }
 	
 	
